@@ -1,0 +1,30 @@
+{
+  "name": "my-figma-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "npm run build -w @my-figma-engine/flowgl && tsc -b && vite build",
+    "build:app": "tsc -b && vite build",
+    "build:lib": "npm run build -w @my-figma-engine/flowgl",
+    "preview": "vite preview --host 0.0.0.0",
+    "lint": "npm run typecheck -w @my-figma-engine/flowgl && tsc -b --pretty false"
+  },
+  "dependencies": {
+    "@my-figma-engine/flowgl": "file:packages/flowgl",
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}

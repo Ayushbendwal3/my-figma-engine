@@ -1,0 +1,35 @@
+{
+  "name": "@my-figma-engine/flowgl",
+  "version": "0.1.0",
+  "description": "A React-Flow-style WebGL2 graph canvas engine for high-volume node editors.",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "main": "./dist/flowgl.umd.js",
+  "module": "./dist/flowgl.es.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/flowgl.es.js",
+      "default": "./dist/flowgl.umd.js"
+    }
+  },
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json --emitDeclarationOnly",
+    "typecheck": "tsc -p tsconfig.build.json --noEmit"
+  },
+  "keywords": [
+    "webgl",
+    "flow",
+    "nodes",
+    "canvas",
+    "graph",
+    "figma",
+    "miro"
+  ],
+  "license": "MIT"
+}
